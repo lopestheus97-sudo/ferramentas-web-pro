@@ -1,0 +1,440 @@
+/* ==========================================================================
+   PRODUCT DETAIL PAGE - ESTILOS
+   ========================================================================== */
+
+.product-detail-page {
+  padding: 2rem 0 5rem;
+}
+
+.detail-top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.detail-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.detail-breadcrumb a {
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.detail-breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.detail-breadcrumb .current {
+  color: #ffffff;
+  font-weight: 600;
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+/* Lado Esquerdo */
+.detail-gallery-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: calc(var(--header-height) + 20px);
+}
+
+.detail-image-wrapper {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 380px;
+}
+
+.detail-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  color: var(--color-primary);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.detail-main-img {
+  max-width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.6));
+  transition: transform var(--transition-normal);
+}
+
+.detail-main-img:hover {
+  transform: scale(1.05);
+}
+
+.detail-assurances {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assurance-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.assurance-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.assurance-item strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+.assurance-item p {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+/* Lado Direito */
+.detail-info-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.detail-brand {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #ffc107;
+  font-weight: 700;
+}
+
+.rating-num {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.detail-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.detail-description {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Preço */
+.detail-pricing-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.pricing-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.help-icon {
+  cursor: help;
+  color: var(--color-text-muted);
+}
+
+.rental-price-big {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  color: var(--color-primary);
+}
+
+.rental-price-big .currency {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.rental-price-big .amount {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.rental-price-big .period {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.pricing-hint {
+  font-size: 0.75rem;
+  color: #888888;
+  margin-top: 4px;
+}
+
+.pricing-col-divider {
+  width: 1px;
+  height: 70px;
+  background: var(--color-border);
+}
+
+.buy-price-val {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.stock-info {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.stock-info strong {
+  color: var(--color-success);
+}
+
+.detail-cta-actions .btn-block {
+  width: 100%;
+}
+
+/* Ficha Técnica */
+.detail-specs-section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.specs-title {
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.spec-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-card);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.spec-icon {
+  color: var(--color-primary);
+}
+
+.spec-label {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.spec-value {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Frete */
+.detail-frete-box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.frete-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.frete-icon {
+  color: var(--color-primary);
+}
+
+.frete-header h4 {
+  font-size: 1rem;
+}
+
+.frete-header p {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.frete-form {
+  display: flex;
+  gap: 10px;
+  max-width: 320px;
+}
+
+.frete-input {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.frete-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.frete-error {
+  color: var(--color-danger);
+  font-size: 0.82rem;
+  margin-top: 8px;
+}
+
+.frete-results {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.frete-results-title {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.frete-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.frete-option-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-card);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.frete-option-info strong {
+  display: block;
+  font-size: 0.88rem;
+  color: #ffffff;
+}
+
+.frete-option-info span {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.frete-option-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+@media (max-width: 960px) {
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .detail-gallery-box {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .detail-pricing-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .pricing-col-divider {
+    width: 100%;
+    height: 1px;
+  }
+  .specs-grid {
+    grid-template-columns: 1fr;
+  }
+}

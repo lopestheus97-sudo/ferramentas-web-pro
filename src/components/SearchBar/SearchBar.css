@@ -1,0 +1,84 @@
+/* ==========================================================================
+   SEARCH BAR - COMPONENTE REUTILIZÁVEL
+   ========================================================================== */
+
+.search-bar-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.search-input-wrapper {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 40px 10px 42px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  transition: all var(--transition-fast);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+  background-color: var(--color-surface-hover);
+}
+
+.search-input::placeholder {
+  color: #777777;
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 50%;
+  transition: color var(--transition-fast);
+}
+
+.search-clear-btn:hover {
+  color: #ffffff;
+}
+
+/* Tamanho Grande */
+.search-bar-lg .search-input {
+  padding: 14px 44px 14px 48px;
+  font-size: 1.05rem;
+}
+
+.search-bar-lg .search-icon {
+  left: 16px;
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 540px) {
+  .search-bar-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
