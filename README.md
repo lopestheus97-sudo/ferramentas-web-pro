@@ -57,13 +57,13 @@ npm -v
 Clone o repositório:
 
 ```bash
-git clone https://github.com/lopestheus97-sudo/mvp-frontend-avancado.git
+git clone https://github.com/lopestheus97-sudo/ferramentas-web-pro.git
 ```
 
 Acesse o diretório do projeto:
 
 ```bash
-cd mvp-frontend-avancado
+cd ferramentas-web-pro
 ```
 
 Instale as dependências:
@@ -232,7 +232,7 @@ Entre os recursos implementados estão:
 A estrutura do projeto segue uma organização modular, separando páginas, componentes, serviços, dados e estilos.
 
 ```text
-mvp-frontend-avancado/
+ferramentas-web-pro/
 ├── public/
 │   ├── favicon.ico
 │   └── imagens/
